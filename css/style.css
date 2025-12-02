@@ -1,0 +1,101 @@
+.gradient-background {
+  background: linear-gradient(300deg, #00bfff, #ff4c68, #ef8172);
+  background-size: 180% 180%;
+  animation: gradient-animation 18s ease infinite;
+}
+
+@keyframes gradient-animation {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+* {
+  max-height: 100vh;
+}
+
+#title {
+  height: 690px;
+  width: 100%;
+}
+.icon-square {
+  width: 3rem;
+  height: 3rem;
+  border-radius: 0.75r;
+}
+
+.profile-img {
+  height: 90px;
+  border-radius: 50%;
+}
+
+.botcolor {
+  background-color: white;
+  color: black;
+  border: none;
+}
+.botcolor:hover {
+  background-color: rgb(217, 217, 254);
+  color: black;
+}
+.toncolor {
+  color: white;
+  border-color: white;
+  fill: white;
+}
+.toncolor:hover {
+  background-color: white;
+  color: black;
+  border: none;
+  fill: black;
+}
+
+.elite {
+  margin-top: 5px;
+}
+
+.sign {
+  color: black;
+  background-color: white;
+  border-color: black;
+}
+.sign:hover {
+  color: white;
+  background-color: black;
+  border-color: black;
+}
+.get {
+  color: white;
+  background-color: #111;
+  border: black;
+}
+.get:hover {
+  background-color: rgb(38, 38, 38);
+  border: rgb(38, 38, 38);
+}
+.contact {
+  color: white;
+  background-color: #111;
+  border: black;
+}
+
+.contact:hover {
+  background-color: rgb(38, 38, 38);
+  border: rgb(38, 38, 38);
+}
+
+.colorfooter {
+  background: linear-gradient(300deg, #00bfff, #ff4c68, #ef8172);
+
+  animation: gradient-animation 18s ease infinite;
+}
+.tindo {
+  padding-left: 200px;
+  padding-bottom: 200px;
+}
